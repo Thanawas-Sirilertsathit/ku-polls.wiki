@@ -1,1 +1,3 @@
-Welcome to the ku-polls wiki!
+# Project Documentation
+
+[Project plan](/Vision and Scope)
