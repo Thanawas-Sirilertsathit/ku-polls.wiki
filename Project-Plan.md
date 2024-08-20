@@ -34,7 +34,9 @@ Project documents include:
 * Github Project for tracking backlog and tasks
 
 ## Timeline
-To be added
+| Week | Major work and Features |
+|------|-------------------------|
+| 1 | Learn Django and web framework |
 
 ## Milestones
 To be added
