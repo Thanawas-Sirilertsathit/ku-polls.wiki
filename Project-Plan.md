@@ -37,6 +37,7 @@ Project documents include:
 | Week | Major work and Features |
 |------|-------------------------|
 | 1 | Learn Django and web framework |
+| | App displays a list of poll questions |
 
 ## Milestones
 | Iteration | Milestones |
