@@ -1,5 +1,6 @@
 # KU Polls Project Plan
 Author : Thanawas Sirilertsathit
+
 Revised : 20 Aug 2024
 
 ## Statement of Work
@@ -77,18 +78,3 @@ To be added
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-To be added
