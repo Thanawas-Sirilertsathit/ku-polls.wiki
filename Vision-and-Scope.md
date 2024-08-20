@@ -21,3 +21,19 @@ SurveyMonkey has even poll question types similar to Google Forms and better for
 | Student Groups | Query some preferences, opinions and results |
 | Poll Respondents | Find and respond to a poll quickly, have identity protected, see the summary of how others respond |
 | Event Participants | See how everyone responds to a poll about the event | 
+
+## Vision
+For the KU community who want to conduct surveys and polls within the community, and who may wish to specify start/end dates for a survey or poll, our product is an easy to use web application that provides ability to submit a choice on poll items, and view or modify one's choice any time during a polling period.
+
+Our product provides a simple web interface for creating polls, responding to polls, and allows everyone to see the results of a poll or survey.
+
+## Additional Detail
+The opening and closing dates for each poll/survey question are optional.
+A question is not visible to web visitors before the opening date, and responding or modifying an existing response is not allowed after the closing date, but the poll/survey and results can be viewed after the closing date.
+
+## Alternative Solutions
+There are other free and paid web-based applications for conducting polls and surveys as described in the [Background]. Two such products are:
+
+* Google Forms - has several types of survey items including multiple choice, matrix, short answer, and free-form long answer. The form owner can manually enable/disable collecting responses and limit the scope to a Google organization (only for G-Suite customers), but cannot specify start/end dates.
+
+* Survey Monkey - has several types of survey items and limit poll dates, but free version has many limitations.
