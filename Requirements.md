@@ -1,4 +1,4 @@
-# Requirements
+# KU Polls Requirements
 ## Functional Requirements
 * Main page displays the active polls and surveys
 * Only authorized people can vote in the active polls or questions
