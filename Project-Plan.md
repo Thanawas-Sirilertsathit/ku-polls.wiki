@@ -42,6 +42,8 @@ Project documents include:
 | Iteration | Milestones |
 |-----------|------------|
 | 1 | Application has a main page to display active poll questions |
+| 4 | Application runs on defined platforms |
+| | Installation detail to create poll questions and initial user credentials |
 
 
 
