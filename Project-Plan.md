@@ -32,6 +32,7 @@ Project documents include:
 ## Technology and Tools
 * Github Wiki for project documents
 * Github Project for tracking backlog and tasks
+* Visual Studio Code
 
 ## Timeline
 | Week | Major work and Features |
