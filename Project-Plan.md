@@ -19,10 +19,24 @@ Project documents include:
 * Summary of Retrospective
 * Software design documents
 
+## Workflow
+* At the beginning of each iteration, the Vision, Project Plan, and Requirements are reviewed and updated.
+* A goal for the iteration and at least 1 milestone are defined and written in the Iteration Plan.
+* Major work for the iteration is defined and recorded in the Iteration Plan.
+* The Iteration Plan, including the goal, milestone, and major work, is added to the wiki.
+* Tasks are defined and written in the Project Backlog on Github.
+* A Github Task Board for this iteration is created to track work in this iteration.
+* Github Flow is used to manage code.
 
+## Technology and Tools
+* Github Wiki for project documents
+* Github Project for tracking backlog and tasks
 
+## Timeline
+To be added
 
-
+## Milestones
+To be added
 
 
 
