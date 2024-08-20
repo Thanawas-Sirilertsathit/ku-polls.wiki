@@ -51,5 +51,5 @@ There are other free and paid web-based applications for conducting polls and su
 ## Out of Scope
 1. Limiting responses based on IP address or a list of allowed usernames or email addresses.
 2. User interface for adding "users" with username and password. The framework provides two mechanisms for this:
-* admin interface to add users and passwords
-* a data import function that can import user data from a JSON or CSV file
+     * admin interface to add users and passwords
+     * a data import function that can import user data from a JSON or CSV file
