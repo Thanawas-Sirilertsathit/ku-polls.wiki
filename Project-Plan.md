@@ -39,7 +39,9 @@ Project documents include:
 | 1 | Learn Django and web framework |
 
 ## Milestones
-To be added
+| Iteration | Milestones |
+|-----------|------------|
+| 1 | Application has a main page to display active poll questions |
 
 
 
