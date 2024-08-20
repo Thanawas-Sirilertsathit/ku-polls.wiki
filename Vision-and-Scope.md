@@ -32,7 +32,7 @@ The opening and closing dates for each poll/survey question are optional.
 A question is not visible to web visitors before the opening date, and responding or modifying an existing response is not allowed after the closing date, but the poll/survey and results can be viewed after the closing date.
 
 ## Alternative Solutions
-There are other free and paid web-based applications for conducting polls and surveys as described in the [Background]. Two such products are:
+There are other free and paid web-based applications for conducting polls and surveys as described in the [[Background]]. Two such products are:
 
 * Google Forms - has several types of survey items including multiple choice, matrix, short answer, and free-form long answer. The form owner can manually enable/disable collecting responses and limit the scope to a Google organization (only for G-Suite customers), but cannot specify start/end dates.
 
