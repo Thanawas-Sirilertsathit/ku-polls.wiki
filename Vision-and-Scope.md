@@ -53,3 +53,10 @@ There are other free and paid web-based applications for conducting polls and su
 2. User interface for adding "users" with username and password. The framework provides two mechanisms for this:
      * admin interface to add users and passwords
      * a data import function that can import user data from a JSON or CSV file
+
+## Optional Features
+These features will not be in the initial release, but may be added to future releases.
+
+1. Any authorized person can create poll or survey questions with multiple choices and a specified start and end date (the polling period). These date are optional; if not specified then a poll remains open indefinitely.
+2. Other poll item formats, such as linear scale (e.g. 1-5), ability to select multiple responses, or short answer poll questions.
+Use OAuth for authentication as an alternative to username and password.
