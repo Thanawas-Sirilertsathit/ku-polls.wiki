@@ -7,3 +7,5 @@ A web application for conducting surveys and polls for authorized people in Kase
 * [[Project Plan]]
 * [[Requirements]]
 * [[Vision and Scope]]
+* [[Iteration 1]]
+* [[Installation]]
