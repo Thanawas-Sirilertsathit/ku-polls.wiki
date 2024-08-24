@@ -1,4 +1,4 @@
-Run these commands respectively
+## Run these commands respectively
 1. Clone github repository
 * git clone https://github.com/Thanawas-Sirilertsathit/ku-polls.git
 2. Change directory to ku-polls
