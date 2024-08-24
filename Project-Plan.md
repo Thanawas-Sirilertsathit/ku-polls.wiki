@@ -39,6 +39,9 @@ Project documents include:
 |------|-------------------------|
 | 1 | Learn Django and web framework |
 | | App displays a list of poll questions |
+| | Admin can create the poll |
+| | General users can vote in poll |
+| | Edit the timezone into Thailand timezone |
 
 ## Milestones
 | Iteration | Milestones |
