@@ -3,6 +3,7 @@ Milestones
 * User can vote into the poll
 * Admin can delete some questions and resetting the publish time
 * User can see the active polls
+* Data migration to json file
 
 Goal
 * The initial interface of the KU-polls web application without authentication for general users
