@@ -11,4 +11,6 @@
 5. Install required modules
 * pip install -r requirements.txt
 6. Run the server
+* python manage.py migrate
+* python manage.py loaddata data/polls-v1.json
 * python manage.py runserver
