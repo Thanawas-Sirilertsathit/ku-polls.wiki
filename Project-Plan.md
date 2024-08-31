@@ -38,6 +38,7 @@ Project documents include:
 | Week | Major work and Features |
 |------|-------------------------|
 | 1 | [[Iteration 1]] |
+| 2 | [[Iteration 2]] |
 
 
 ## Milestones
@@ -46,6 +47,7 @@ Project documents include:
 | 1 | Application has a main page to display active poll questions |
 | | User can vote in the poll |
 | | Admin can create choices and questions for poll |
+| 2 | 
 | 4 | Application runs on defined platforms |
 | | Installation detail to create poll questions and initial user credentials |
 
