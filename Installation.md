@@ -1,13 +1,13 @@
 ## Run these commands respectively
 1. Clone github repository
 
-'''git clone https://github.com/Thanawas-Sirilertsathit/ku-polls.git'''
+```git clone https://github.com/Thanawas-Sirilertsathit/ku-polls.git
 2. Change directory to ku-polls
 
-``cd ku-polls``
+```cd ku-polls
 3. Create Virtual Environment
 
-``python -m venv env``
+```python -m venv env
 4. Activate Virtual Environment
 ``env\Scripts\activate`` (For window)
 ``source env/bin/activate`` (For mac and linux)
