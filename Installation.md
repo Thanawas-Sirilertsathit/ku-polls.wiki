@@ -1,6 +1,6 @@
 ## Run these commands respectively
 1. Clone github repository
-`git clone https://github.com/Thanawas-Sirilertsathit/ku-polls.git
+``git clone https://github.com/Thanawas-Sirilertsathit/ku-polls.git``
 2. Change directory to ku-polls
 * cd ku-polls
 3. Create Virtual Environment
