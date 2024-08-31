@@ -25,6 +25,7 @@ source env/bin/activate
 pip install -r requirements.txt
 ```
 6. Apply config
+
 Create a file called ``.env.production`` then copy format of ``sample.env`` and put information into ``.env.production``
 7. Run the server
 ```
