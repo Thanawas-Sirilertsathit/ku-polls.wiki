@@ -47,7 +47,10 @@ Project documents include:
 | 1 | Application has a main page to display active poll questions |
 | | User can vote in the poll |
 | | Admin can create choices and questions for poll |
-| 2 | 
+| 2 | Question has end date |
+| | Apply python-decouple to prevent user from sensitive data |
+| | Has navigation system for all pages |
+| | Complete decoration |
 | 4 | Application runs on defined platforms |
 | | Installation detail to create poll questions and initial user credentials |
 
