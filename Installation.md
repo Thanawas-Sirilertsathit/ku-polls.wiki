@@ -4,15 +4,35 @@
 git clone https://github.com/Thanawas-Sirilertsathit/ku-polls.git
 ```
 2. Change directory to ku-polls
-```cd ku-polls
+```
+cd ku-polls
+```
 3. Create Virtual Environment
-```python -m venv env
+```
+python -m venv env
+```
 4. Activate Virtual Environment
-``env\Scripts\activate`` (For window)
-``source env/bin/activate`` (For mac and linux)
+For window
+```
+env\Scripts\activate
+```
+For MacOS and Linux
+```
+source env/bin/activate
+```
 5. Install required modules
-* pip install -r requirements.txt
-6. Run the server
-* python manage.py migrate
-* python manage.py loaddata data/polls-v1.json
-* python manage.py runserver
+```
+pip install -r requirements.txt
+```
+6. Apply config
+Create a file called ``.env.production`` then copy format of ``sample.env`` and put information into ``.env.production``
+7. Run the server
+```
+python manage.py migrate
+```
+```
+python manage.py loaddata data/polls-v2.json
+```
+```
+python manage.py runserver
+```
