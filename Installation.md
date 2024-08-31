@@ -12,13 +12,11 @@ cd ku-polls
 python -m venv env
 ```
 4. Activate Virtual Environment
-For window
 ```
-env\Scripts\activate
+env\Scripts\activate # For Window
 ```
-For MacOS and Linux
 ```
-source env/bin/activate
+source env/bin/activate # For MacOS and Linux
 ```
 5. Install required modules
 ```
