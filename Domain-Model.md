@@ -7,3 +7,12 @@ The diagram shows the relationship of Question model that contains question_text
 ![Domain Model](https://media.discordapp.net/attachments/858878993381720094/1279284545497333760/IMG_4197.jpg?ex=66d3e213&is=66d29093&hm=129e84c49b36d84f700e02c2dfca08b440b5456a5950fce6b150aee7b5fee8d2&=&format=webp&width=362&height=467)
 
 This diagram added one more attribute for Question which is end_date because we implemented end_date in this iteration.
+
+## Iteration 3 Domain Model
+![Domain Model]()
+
+```
+def votes(choice:Choice):
+    query_vote = Vote.objects.filter(Vote.objects__contain(choice))
+    return query_vote.size()
+```
