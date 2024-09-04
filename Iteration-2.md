@@ -1,21 +1,21 @@
-Milestones
+## Milestones
 
 * Question has end date
 * Apply python-decouple to prevent user from sensitive data
 * Has navigation system for all pages
 * Complete decoration
 
-Goal
+## Goal
 
 * Improve user interface from [[Iteration 1]] to make it more convenient for users
 * Improve question system that has end date
 
-Features
+## Features
 
 * Admin can add end date to the question to set the close date of that poll question
 * Users can navigate through the web application by using texts and buttons
 
-Acceptance criteria
+## Acceptance criteria
 
 * Users can navigate by using texts and buttons easily
 * Admin can create poll with end date
