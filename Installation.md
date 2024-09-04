@@ -31,7 +31,10 @@ Create a file called ``.env.production`` then copy format of ``sample.env`` and 
 python manage.py migrate
 ```
 ```
-python manage.py loaddata data/polls-v2.json
+python manage.py loaddata data/polls-v3.json
+```
+```
+python manage.py loaddata data/users.json
 ```
 ```
 python manage.py runserver
