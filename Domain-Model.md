@@ -11,7 +11,7 @@ This diagram added one more attribute for Question which is end_date because we 
 ## Iteration 3 Domain Model
 ![Domain Model](https://media.discordapp.net/attachments/858878993381720094/1280882743097430046/image.jpg?ex=66d9b283&is=66d86103&hm=bf3a51514489efb9ac9fbd24b8dea0d2233edb10c8a8b3b6eba0fc3a04cd8668&=&format=webp&width=362&height=467)
 
-We count the number of votes for a specific choice by filtering through the Vote model.
+We count the number of votes for a specific choice by counting through the built-in vote_set that is inverse direction from Vote --> Choice.
 ```
 def votes(self):
     """Return the votes of the choice"""
