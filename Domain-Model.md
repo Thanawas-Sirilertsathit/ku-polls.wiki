@@ -9,11 +9,11 @@ The diagram shows the relationship of Question model that contains question_text
 This diagram added one more attribute for Question which is end_date because we implemented end_date in this iteration.
 
 ## Iteration 3 Domain Model
-![Domain Model](https://media.discordapp.net/attachments/858878993381720094/1280421164493045855/image.jpg?ex=66d804a2&is=66d6b322&hm=7e8670e1fba43bb59865bed015da06c4b4068770f1e0c0cb836c0a95e48618cb&=&format=webp&width=271&height=350)
+![Domain Model](https://media.discordapp.net/attachments/858878993381720094/1280882743097430046/image.jpg?ex=66d9b283&is=66d86103&hm=bf3a51514489efb9ac9fbd24b8dea0d2233edb10c8a8b3b6eba0fc3a04cd8668&=&format=webp&width=362&height=467)
 
 We count the number of votes for a specific choice by filtering through the Vote model.
 ```
-def votes(choice:Choice):
-    query_vote = Vote.objects.filter(Vote.objects__contain(choice))
-    return query_vote.size()
+def votes(self):
+    """Return the votes of the choice"""
+    return self.vote_set.count()
 ```
