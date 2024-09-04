@@ -39,6 +39,7 @@ Project documents include:
 |------|-------------------------|
 | 1 | [[Iteration 1]] |
 | 2 | [[Iteration 2]] |
+| 3 | [[Iteration 3]] |
 
 
 ## Milestones
@@ -51,8 +52,10 @@ Project documents include:
 | | Apply python-decouple to prevent user from sensitive data |
 | | Has navigation system for all pages |
 | | Complete decoration |
-| 4 | Application runs on defined platforms |
-| | Installation detail to create poll questions and initial user credentials |
+| 3 | 1 User 1 vote per question |
+| | Visitor can login and signup |
+| | User can logout |
+| | Display previous choice that user selected |
 
 
 
