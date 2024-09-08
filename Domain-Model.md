@@ -1,5 +1,5 @@
 ## Iteration 1 Domain Model
-![Domain Model](../../images/dm1.jpg)
+![Domain Model](../../../images/dm1.jpg)
 The diagram shows the relationship of Question model that contains question_text and pub_date. In the same time, the Choice model contains choice_text and vote. Moreover, the Question and Choice has a relationship of association which can be implemented in one to many or many to one direction.
 
 ## Iteration 2 Domain Model
