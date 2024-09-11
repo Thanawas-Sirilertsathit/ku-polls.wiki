@@ -40,6 +40,7 @@ Project documents include:
 | 1 | [[Iteration 1]] |
 | 2 | [[Iteration 2]] |
 | 3 | [[Iteration 3]] |
+| 4 | [[Iteration 4]] |
 
 
 ## Milestones
@@ -56,6 +57,12 @@ Project documents include:
 | | Visitor can login and signup |
 | | User can logout |
 | | Display previous choice that user selected |
+| 4 | User can cancel his own vote |
+| | Display all available polls in the index page |
+| | Pass django test in github workflow |
+| | Pass flake8 test in github workflow | 
+| | Release the release candidate 1 |
+| | Release the final release v1.0.0 |
 
 
 
