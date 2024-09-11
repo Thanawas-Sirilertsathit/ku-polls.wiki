@@ -56,7 +56,7 @@ python manage.py loaddata data/polls-v4.json data/votes-v4.json data/users.json
 python manage.py test tests
 ```
 
-After you done all 8 steps, you can run the application.
+After you complete all 8 steps, you can run the application.
 
 ## Run the application
 
